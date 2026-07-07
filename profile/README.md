@@ -1,37 +1,17 @@
-[<span style="color:#0066cc">English</span>](#english) | [<span style="color:#0066cc">Français</span>](#french)
+# Tansoftware
 
----
+Des produits numériques sur-mesure, du web au mobile, pensés pour durer.
 
-## <span style="color:#0066cc">Français</span>
+## Ce que nous faisons
 
-### <span style="color:#009900">Développement de produits numériques</span>
+Nous concevons des applications web et mobiles, des espaces clients sécurisés et des sites sur-mesure, construits autour de votre besoin réel et pensés pour évoluer avec vous.
 
-Bonjour 👋,
+## Notre façon de travailler
 
-**Tansoftware** est une agence web unipersonnelle basée à Nantes, fondée par Tanguy Chénier.
+- Un interlocuteur unique, du premier échange à la mise en ligne
+- 100 % à distance, partout en France
+- Des produits qui vous appartiennent, faits pour durer
 
-Nous créons des applications web et mobiles et proposons également des audits et des services de conseil.
+## Parlons de votre projet
 
-N'hésitez pas à nous contacter pour discuter de vos besoins et explorer comment nous pourrions collaborer ensemble. 🚀
-
-**Discutons de votre projet.**  
-[Visitez notre site web →](https://www.tansoftware.com)
-
----
-
-## <span style="color:#0066cc">English</span>
-
-### <span style="color:#009900">Digital Product Development</span>
-
-Hello 👋,
-
-**Tansoftware** is a one-person web agency based in Nantes, founded by Tanguy Chénier.
-
-We develop web and mobile applications and also offer audit and consulting services.
-
-Feel free to contact us to discuss your needs and explore how we could work together. 🚀
-
-**Let’s discuss your project.**  
-[Visit our website →](https://www.tansoftware.com)
-
----
+Écrivez-nous : [www.tansoftware.com](https://www.tansoftware.com)
