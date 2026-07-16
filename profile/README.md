@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tan-Software/.github/main/profile/logo.png" alt="Tansoftware" width="128">
+  <img src="https://raw.githubusercontent.com/Tan-Software/.github/main/profile/logo.png" alt="Tansoftware" width="600">
 
-  # Tansoftware
 
   **Des produits numériques sur-mesure, du web au mobile, pensés pour durer.**
 </div>
