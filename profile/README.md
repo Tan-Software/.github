@@ -18,6 +18,10 @@ Applications web et mobiles, espaces clients sécurisés, sites vitrines et logi
 - Un accompagnement dans la durée : maintenance et évolutions.
 - Le projet vous appartient : hébergement et nom de domaine à votre nom.
 
+## Notre produit
+
+[**Veille Marché**](https://veille-marche.fr), les concours et marchés publics de maîtrise d'œuvre de vos départements, triés chaque matin pour les architectes et les bureaux d'études.
+
 ## Parlons de votre projet
 
 [**www.tansoftware.com**](https://www.tansoftware.com)
