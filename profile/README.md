@@ -1,27 +1,21 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Tan-Software/.github/main/profile/logo.png" alt="Tansoftware" width="600">
+# <img src="./tansoftware.svg" alt="Monogramme" width="34" height="34" align="middle"> Tansoftware
 
+**Agence web indépendante, basée à Rennes et à Nantes.**
 
-  **Des produits numériques sur-mesure, du web au mobile, pensés pour durer.**
-</div>
+Nous concevons des sites vitrines et des applications web et mobiles sur mesure pour des entreprises partout en France.
 
----
+[Parlons de votre projet](https://tansoftware.com/#contact) · [Voir nos réalisations](https://tansoftware.com/#projets)
 
-## Ce que nous concevons
+## Prestations
 
-Applications web et mobiles, espaces clients sécurisés, sites vitrines et logiciels métier — construits autour de votre besoin réel et faits pour évoluer avec vous.
+- **Sites vitrines** — création et refonte de sites pour présenter votre activité et faciliter la prise de contact.
+- **Applications web et outils métier** — espaces clients sécurisés, outils de gestion et interfaces adaptées à vos processus.
+- **Applications mobiles** — développement iOS et Android pour proposer vos services sur téléphone.
 
-## Notre façon de travailler
+Un seul interlocuteur vous accompagne à distance, du cadrage à la mise en ligne, puis dans la maintenance et les évolutions. L’hébergement et le nom de domaine restent à votre nom.
 
-- Un interlocuteur unique, du premier échange à la mise en ligne.
-- 100 % à distance, partout en France.
-- Un accompagnement dans la durée : maintenance et évolutions.
-- Le projet vous appartient : hébergement et nom de domaine à votre nom.
+## Veille Marché
 
-## Notre produit
+Notre outil de veille pour les architectes et les bureaux d’études repère chaque matin les concours et marchés publics de maîtrise d’œuvre dans les départements que vous suivez.
 
-[**Veille Marché**](https://veille-marche.fr), les concours et marchés publics de maîtrise d'œuvre de vos départements, triés chaque matin pour les architectes et les bureaux d'études.
-
-## Parlons de votre projet
-
-[**www.tansoftware.com**](https://www.tansoftware.com)
+[Découvrir Veille Marché](https://tansoftware.com/nos-applications)
