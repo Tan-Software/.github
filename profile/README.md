@@ -1,21 +1,19 @@
-# <img src="./tansoftware.svg" alt="Monogramme" width="34" height="34" align="middle"> Tansoftware
+[![Tansoftware.com · Le numérique qui rend service](https://raw.githubusercontent.com/Tan-Software/.github/main/profile/tansoftware-banniere.webp)](https://tansoftware.com/)
 
-**Agence web indépendante, basée à Rennes et à Nantes.**
+# Tansoftware
 
-Nous concevons des sites vitrines et des applications web et mobiles sur mesure pour des entreprises partout en France.
+**Sites internet, applications web et mobiles, logiciels métier sur mesure.**
 
-[Parlons de votre projet](https://tansoftware.com/#contact) · [Voir nos réalisations](https://tansoftware.com/#projets)
+Tansoftware conçoit, développe et met en ligne des outils qui simplifient les démarches et le travail quotidien. L’agence intervient sur de nouveaux projets comme sur la refonte de l’existant.
 
-## Prestations
+[Présenter votre projet](https://tansoftware.com/#contact) · [Voir les réalisations](https://tansoftware.com/#projets)
 
-- **Sites vitrines** — création et refonte de sites pour présenter votre activité et faciliter la prise de contact.
-- **Applications web et outils métier** — espaces clients sécurisés, outils de gestion et interfaces adaptées à vos processus.
-- **Applications mobiles** — développement iOS et Android pour proposer vos services sur téléphone.
+## Trois réalisations
 
-Un seul interlocuteur vous accompagne à distance, du cadrage à la mise en ligne, puis dans la maintenance et les évolutions. L’hébergement et le nom de domaine restent à votre nom.
+- **[Langues matern’ELLES](https://tansoftware.com/realisations/langues-maternelles)** — Une application mobile qui facilite les échanges entre les équipes de maternité et les patientes qui ne parlent pas français.
+- **[Michaela Schoen](https://tansoftware.com/realisations/michaela-schoen)** — Un site vitrine pour présenter l’activité d’une traductrice-interprète assermentée en allemand et recevoir des demandes de devis.
+- **[Veille Marché](https://veille-marche.fr/)** — Un outil qui aide les architectes et bureaux d’études à repérer les marchés publics de maîtrise d’œuvre par mission et par département.
 
-## Veille Marché
+## De la conception à la mise en ligne
 
-Notre outil de veille pour les architectes et les bureaux d’études repère chaque matin les concours et marchés publics de maîtrise d’œuvre dans les départements que vous suivez.
-
-[Découvrir Veille Marché](https://tansoftware.com/nos-applications)
+Un interlocuteur suit le projet de bout en bout : cadrage, conception, développement et mise en ligne. L’hébergement et la maintenance peuvent être pris en charge selon les besoins du projet.
