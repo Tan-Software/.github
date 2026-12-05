@@ -6,7 +6,7 @@
 
 # Sites et applications sur mesure
 
-Création et refonte de sites internet, développement d’applications web et mobiles et de logiciels métier. Un seul interlocuteur, du cadrage à la mise en ligne. L’hébergement et la maintenance peuvent aussi être pris en charge.
+Création et refonte de sites internet, développement d’applications web et mobiles et de logiciels métier. Une prestation clé en main, avec un seul interlocuteur du cadrage à la mise en ligne. Nous assurons ensuite l’hébergement et la maintenance.
 
 **[Présenter votre projet](https://tansoftware.com/#contact)** · [Voir les réalisations](https://tansoftware.com/#projets)
 
