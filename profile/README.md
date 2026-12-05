@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://tansoftware.com/">
-    <img src="https://raw.githubusercontent.com/Tan-Software/.github/main/profile/banniere.webp" alt="tansoftware.com · Le numérique qui rend service." width="760">
+    <img src="https://raw.githubusercontent.com/Tan-Software/.github/main/profile/banniere.webp" alt="tansoftware.com · Le numérique qui rend service.">
   </a>
 </p>
 
